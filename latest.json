@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.27.25",
+ "version": "v2026.11.28.1",
  "board": "askey,rt4230w-rev6",
- "package": "packages/v2026.11.27.25.tar.gz",
- "sha256": "74e6361b48686ee7edefe7a09cf695857012cb3f6973ffeec092a67dbf3b8a3b",
- "size": 154546,
- "notes": "「VPN 设置」改名为「网络设置」。",
- "published": "2026-11-27",
+ "package": "packages/v2026.11.28.1.tar.gz",
+ "sha256": "49ac822b89d47f801bb39f6102e4095f9d7667aa0caf0239fc9ae2e201ed2840",
+ "size": 156333,
+ "notes": "本地节点可以改成自己起的名字：点节点后面的「改名」，输入名字回车即可，随时能还原成原来的名字。",
+ "published": "2026-11-29",
  "mirrors": []
 }
