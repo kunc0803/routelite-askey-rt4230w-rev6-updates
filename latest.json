@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.29.3",
+ "version": "v2026.11.30.1",
  "board": "askey,rt4230w-rev6",
- "package": "packages/v2026.11.29.3.tar.gz",
- "sha256": "ccb00ec86f556e85c5546c0822f02dd18c569b36d5dea4cac3a1fbd405ac0d34",
- "size": 157409,
- "notes": "「检查设置」里加了「分流 / IP 检测」链接，iPhone 的说明紧接在它下面；网站分流页顶部也有这个链接。",
+ "package": "packages/v2026.11.30.1.tar.gz",
+ "sha256": "c05166cdc05e58488560d84815932a1fc74c3d5b1c553c11383d4bdce6460954",
+ "size": 157393,
+ "notes": "访客 Wi-Fi 的取名提示改得更直白：名字随便起，只要和主 Wi-Fi、智能家居 Wi-Fi 的名字都不一样就行，不再让人以为必须叫「xx-访客」。",
  "published": "2026-11-30",
  "mirrors": []
 }
