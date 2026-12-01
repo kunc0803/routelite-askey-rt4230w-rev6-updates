@@ -1,10 +1,10 @@
 {
- "version": "v2026.12.01.6",
+ "version": "v2026.12.01.7",
  "board": "askey,rt4230w-rev6",
- "package": "packages/v2026.12.01.6.tar.gz",
- "sha256": "6c43a1c2e187b28611314031ac2e9b140932a3f318b952cb198ae3afa507e4f0",
- "size": 173047,
- "notes": "家宽可以直接粘贴 vless、trojan 等链接；重复添加同一个家宽会提示；同一台服务器不再自己连自己",
+ "package": "packages/v2026.12.01.7.tar.gz",
+ "sha256": "97932e3cecd65476dfaa8d16f4afb71ca5f06a91923101be6345cf094fe5169b",
+ "size": 173094,
+ "notes": "修复手机上 DNS 说明文字超出屏幕",
  "published": "2026-12-01",
  "mirrors": []
 }
